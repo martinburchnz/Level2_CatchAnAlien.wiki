@@ -42,7 +42,7 @@ _get a valid number of lives_
 _When the user clicks ‘Start’, enable timers to start the game._  
 
 _Repeat_
-    _Move planets down the screen._  
+   Move planets down the screen.
 
     _Move the player’s spaceship left or right in response to the arrow keys._  
 
