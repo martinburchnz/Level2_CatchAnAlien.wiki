@@ -5,10 +5,10 @@
 You are required to create a simple dodge type game for a class of seven year olds to play. The game should be animated where the player can move an object left or right to avoid other objects moving straight down the game area. In this example the object being moved is a spaceship and it is dodging planets. Points are gained for each planet successfully dodged. A life is lost if a planet collides with the spaceship.
 
 ## Specifications:
-•	On starting the player should be given the game’s instructions.
-•	Each player enters their name. 
-•	The player should then be asked how many lives they want. (This should be a number between 1 and 5 inclusive). 
-•	Introduce levels of difficulty as the player’s score gets higher. (This could be speeding up the planets or slowing down the spaceship’s movement).
+* On starting the player should be given the game’s instructions.
+* Each player enters their name. 
+* The player should then be asked how many lives they want. (This should be a number between 1 and 5 inclusive). 
+* Introduce levels of difficulty as the player’s score gets higher. (This could be speeding up the planets or slowing down the spaceship’s movement).
 
 **1.	Investigate and understand the problem:  What is required?**
 
@@ -29,32 +29,25 @@ First we will write a general algorithm for the game. Then we will break it down
 
 Possible Algorithm of the solution (Pseudo-code)  
 
-_Display the initial screen._  
-
-_Declare the variables to be used._  
-
-_Display instructions_  
-
-_get a valid player name_  
-
-_get a valid number of lives_  
-
-_When the user clicks ‘Start’, enable timers to start the game._  
-
-_Repeat_
+_Display the initial screen.  
+Declare the variables to be used.  
+Display instructions  
+get a valid player name  
+get a valid number of lives  
+When the user clicks ‘Start’, enable timers to start the game.  
+Repeat
    Move planets down the screen.
-
     Move the player’s spaceship left or right in response to the arrow keys.  
     If a planet reaches the bottom of the screen then  
         Place planet at top of the screen
-	Increase score by 1.
-	Display the score.
+    Increase score by 1.
+	    Display the score.
 
     If a planet hits the player’s spaceship then
 	Decrease lives by 1
 	Display the score.
 
-Until user clicks the ‘Quit’ button or game is over.
+Until user clicks the ‘Quit’ button or game is over.__
 
 Here is a draft of the GUI (Graphical User Interface) i.e. the form.
 
