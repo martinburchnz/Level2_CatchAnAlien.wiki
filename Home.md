@@ -50,4 +50,4 @@ _Until user clicks the ‘Quit’ button or game is over._
 
 Here is a draft of the GUI (Graphical User Interface) i.e. the form.
 
-https://github.com/martinburchnz/Level2_CatchAnAlien/blob/master/Design.png
+
