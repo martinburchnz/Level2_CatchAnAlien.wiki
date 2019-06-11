@@ -29,26 +29,26 @@ First we will write a general algorithm for the game. Then we will break it down
 
 Possible Algorithm of the solution (Pseudo-code)  
 
-_Display the initial screen.  _
-_Declare the variables to be used.  _
-_Display instructions  _
-_get a valid player name  _
-_get a valid number of lives  _
-_When the user clicks ‘Start’, enable timers to start the game.  _
-_Repeat_
-   _Move planets down the screen._
-    _Move the player’s spaceship left or right in response to the arrow keys.  _
-    _If a planet reaches the bottom of the screen then  _
-        _Place planet at top of the screen_
-    _Increase score by 1._
-	    _Display the score._
+_Display the initial screen._    
+_Declare the variables to be used._    
+_Display instructions_    
+_get a valid player name_    
+_get a valid number of lives_    
+_When the user clicks ‘Start’, enable timers to start the game._    
+_Repeat_    
+    _Move planets down the screen_   
+    _Move the player’s spaceship left or right in response to the arrow keys_    
+    
+    _If a planet reaches the bottom of the screen then_
+     _Place planet at top of the screen_
+     _Increase score by 1_
+     _Display the score_  
+   
+     _If a planet hits the player’s spaceship then_    
+            _Decrease lives by 1_    
+	    _Display the score._    
 
-    _If a planet hits the player’s spaceship then_
-	_Decrease lives by 1_
-	_Display the score._
-
-_Until user clicks the ‘Quit’ button or game is over.___
-
+_Until user clicks the ‘Quit’ button or game is over._    
 Here is a draft of the GUI (Graphical User Interface) i.e. the form.
 
 
