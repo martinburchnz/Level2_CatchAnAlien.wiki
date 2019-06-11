@@ -40,4 +40,4 @@ _End_
 
 Here is a draft of the GUI (Graphical User Interface) i.e. the form.
 
-
+![Sketch of game interface](https://github.com/martinburchnz/Level2_CatchAnAlien/blob/master/CatchAnAlienDesign.png)
