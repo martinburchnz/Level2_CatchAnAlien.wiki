@@ -21,11 +21,11 @@ We need to draw the alien on the game area and we need to move it around.
 So our methods are:    
 drawAlien, moveAlien and Alien(the Constructor to initialize our fields).    
 
-We need a timer to move the alien randomly around the game panel and call the paint event (to draw the alien on the game panel)
-A timer to count down.
-A Paint event to draw the alien in the panel.
-A Mouse down event (if the mouse is clicked on the alien add one to the score)
-A Menu strip for starting: set score to 0, enable the timers to start the game and exiting the game.
+We need a timer to move the alien randomly around the game panel and call the paint event (to draw the alien on the game panel)    
+A timer to count down.    
+A Paint event to draw the alien in the panel.    
+A Mouse down event (if the mouse is clicked on the alien add one to the score)    
+A Menu strip for starting: set score to 0, enable the timers to start the game and exiting the game.   
 
 
 
