@@ -44,19 +44,17 @@ _When the user clicks ‘Start’, enable timers to start the game._
 _Repeat_
    Move planets down the screen.
 
-    _Move the player’s spaceship left or right in response to the arrow keys._  
+    Move the player’s spaceship left or right in response to the arrow keys.  
+    If a planet reaches the bottom of the screen then  
+        Place planet at top of the screen
+	Increase score by 1.
+	Display the score.
 
-    _If a planet reaches the bottom of the screen then_  
+    If a planet hits the player’s spaceship then
+	Decrease lives by 1
+	Display the score.
 
-    _Place planet at top of the screen_
-	_Increase score by 1._
-	_Display the score._
-
-    _If a planet hits the player’s spaceship then_
-	_Decrease lives by 1_
-	_Display the score._
-
-_Until user clicks the ‘Quit’ button or game is over._
+Until user clicks the ‘Quit’ button or game is over.
 
 Here is a draft of the GUI (Graphical User Interface) i.e. the form.
 
