@@ -49,6 +49,6 @@ _Repeat_
 _Until user clicks the ‘Quit’ button or game is over._    
 
 Here is a draft of the GUI (Graphical User Interface) i.e. the form.
-![design](https://github.com/martinburchnz/Level2_CatchAnAlien/commit/d069add96f68d9cc94fc37212221e2d12cc35b76#diff-0a861a31ca6d7dac4510962b47ff25df)
+
 
 
