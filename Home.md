@@ -27,22 +27,32 @@ _Processing:_ program needs to move the planets down the game area (pnlGame). Th
 First we will write a general algorithm for the game. Then we will break it down into chunks of code.
  
 
-_Possible Algorithm of the solution (Pseudo-code)_
-_Display the initial screen._
-_Declare the variables to be used._
-_Display instructions_
-_get a valid player name_
-_get a valid number of lives_
-_When the user clicks ‘Start’, enable timers to start the game._
+Possible Algorithm of the solution (Pseudo-code)  
+
+_Display the initial screen._  
+
+_Declare the variables to be used._  
+
+_Display instructions_  
+
+_get a valid player name_  
+
+_get a valid number of lives_  
+
+_When the user clicks ‘Start’, enable timers to start the game._  
+
 _Repeat_
-_Move planets down the screen._
-_Move the player’s spaceship left or right in response to the arrow keys._
-_If a planet reaches the bottom of the screen then_
-_Place planet at top of the screen_
+    _Move planets down the screen._  
+
+    _Move the player’s spaceship left or right in response to the arrow keys._  
+
+    _If a planet reaches the bottom of the screen then_  
+
+    _Place planet at top of the screen_
 	_Increase score by 1._
 	_Display the score._
 
-_If a planet hits the player’s spaceship then_
+    _If a planet hits the player’s spaceship then_
 	_Decrease lives by 1_
 	_Display the score._
 
