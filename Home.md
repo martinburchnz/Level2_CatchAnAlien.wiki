@@ -28,11 +28,11 @@ _Display the initial screen._
 _Declare the variables to be used._    
 _When the user clicks ‘Start’, enable timers_    
 _Repeat_    
-    _Move ‘alien’ around the playing area._    
+    ```_Move ‘alien’ around the playing area._        
     _If user clicks on ‘alien’ then_    
         _Increase score by 1._    
-        _Decrease time by 1._    
-_Until user clicks the ‘Quit’ button or timeleft = 0._    
+        _Decrease time by 1._```   
+_Until user clicks the ‘Quit’ button or timeleft = 0._        
 _If timeleft = 0 then_    
     _Display final score._    
     _End_
