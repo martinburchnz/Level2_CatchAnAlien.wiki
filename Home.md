@@ -24,7 +24,7 @@ First we will write a general algorithm for the game. Then we will break it down
 
 Possible Algorithm of the solution (Pseudo-code)  
 
-```
+
 _Display the initial screen._    
 
 _Declare the variables to be used._  
@@ -42,7 +42,7 @@ _If timeleft = 0 then_
     _Display final score._    
 
 _End_
-```
+
 
 Here is a draft of the GUI (Graphical User Interface) i.e. the form.
 
